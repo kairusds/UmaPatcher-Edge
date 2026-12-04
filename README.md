@@ -1,4 +1,4 @@
-# UmaPatcher
+# UmaPatcher Edge
 <img align="right" width="96" height="96" src="app/src/main/res/mipmap-xxhdpi/ic_launcher.webp">
 
 [![Discord server](https://dcbadge.limes.pink/api/server/https://discord.gg/YjBgmuqqYr)](https://discord.gg/YjBgmuqqYr)
